@@ -1,0 +1,1286 @@
+{
+  "generated_at": "2026-11-27 19:31:31",
+  "runtime_s": 13.2,
+  "scenarios": [
+    {
+      "name": "F01",
+      "seed": 300,
+      "supply_ratio": 0.7,
+      "cold_vans": 1,
+      "ambient_vans": 1,
+      "donated_kg": 736,
+      "accepted_kg": 642,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 98,
+          "unsafe_or_late_kg": 428,
+          "perishable_rescue_rate": 0.1581,
+          "perishable_wasted_kg": 442,
+          "priority_weighted_kg": 135.2,
+          "meals_est": 209,
+          "km": 532.7,
+          "kg_per_km": 0.18,
+          "fulfilment_gini": 0.543,
+          "high_priority_fulfilment": 0.0473,
+          "violations": 28,
+          "unrouted_jobs": 0,
+          "ms": 1.3
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 278,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.3771,
+          "perishable_wasted_kg": 327,
+          "priority_weighted_kg": 511.4,
+          "meals_est": 574,
+          "km": 172.4,
+          "kg_per_km": 1.61,
+          "fulfilment_gini": 0.5401,
+          "high_priority_fulfilment": 0.4248,
+          "violations": 0,
+          "unrouted_jobs": 25,
+          "ms": 96.8
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 133,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2305,
+          "perishable_wasted_kg": 404,
+          "priority_weighted_kg": 189.4,
+          "meals_est": 297,
+          "km": 167.8,
+          "kg_per_km": 0.79,
+          "fulfilment_gini": 0.5667,
+          "high_priority_fulfilment": 0.2628,
+          "violations": 0,
+          "unrouted_jobs": 27,
+          "ms": 7.4
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 298,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.4019,
+          "perishable_wasted_kg": 314,
+          "priority_weighted_kg": 523.9,
+          "meals_est": 613,
+          "km": 159.1,
+          "kg_per_km": 1.87,
+          "fulfilment_gini": 0.503,
+          "high_priority_fulfilment": 0.5466,
+          "violations": 0,
+          "unrouted_jobs": 21,
+          "ms": 140.2
+        }
+      }
+    },
+    {
+      "name": "F02",
+      "seed": 301,
+      "supply_ratio": 0.7,
+      "cold_vans": 1,
+      "ambient_vans": 1,
+      "donated_kg": 926,
+      "accepted_kg": 829,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 194,
+          "unsafe_or_late_kg": 510,
+          "perishable_rescue_rate": 0.2315,
+          "perishable_wasted_kg": 468,
+          "priority_weighted_kg": 233.6,
+          "meals_est": 379,
+          "km": 558.3,
+          "kg_per_km": 0.35,
+          "fulfilment_gini": 0.4573,
+          "high_priority_fulfilment": 0.0673,
+          "violations": 28,
+          "unrouted_jobs": 0,
+          "ms": 1.4
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 334,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.4631,
+          "perishable_wasted_kg": 327,
+          "priority_weighted_kg": 578.2,
+          "meals_est": 707,
+          "km": 168.6,
+          "kg_per_km": 1.98,
+          "fulfilment_gini": 0.5527,
+          "high_priority_fulfilment": 0.4463,
+          "violations": 0,
+          "unrouted_jobs": 28,
+          "ms": 105.1
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 154,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.1691,
+          "perishable_wasted_kg": 506,
+          "priority_weighted_kg": 295.9,
+          "meals_est": 348,
+          "km": 140.4,
+          "kg_per_km": 1.1,
+          "fulfilment_gini": 0.6328,
+          "high_priority_fulfilment": 0.5238,
+          "violations": 0,
+          "unrouted_jobs": 28,
+          "ms": 7.6
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 365,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.4335,
+          "perishable_wasted_kg": 345,
+          "priority_weighted_kg": 622.7,
+          "meals_est": 771,
+          "km": 169.4,
+          "kg_per_km": 2.15,
+          "fulfilment_gini": 0.5352,
+          "high_priority_fulfilment": 0.418,
+          "violations": 0,
+          "unrouted_jobs": 24,
+          "ms": 165.5
+        }
+      }
+    },
+    {
+      "name": "F03",
+      "seed": 302,
+      "supply_ratio": 0.7,
+      "cold_vans": 2,
+      "ambient_vans": 2,
+      "donated_kg": 1106,
+      "accepted_kg": 985,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 424,
+          "unsafe_or_late_kg": 558,
+          "perishable_rescue_rate": 0.2862,
+          "perishable_wasted_kg": 454,
+          "priority_weighted_kg": 527.5,
+          "meals_est": 882,
+          "km": 798.0,
+          "kg_per_km": 0.53,
+          "fulfilment_gini": 0.3948,
+          "high_priority_fulfilment": 0.0916,
+          "violations": 32,
+          "unrouted_jobs": 0,
+          "ms": 1.4
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 748,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.7972,
+          "perishable_wasted_kg": 129,
+          "priority_weighted_kg": 1224.4,
+          "meals_est": 1595,
+          "km": 317.4,
+          "kg_per_km": 2.36,
+          "fulfilment_gini": 0.3476,
+          "high_priority_fulfilment": 0.8597,
+          "violations": 0,
+          "unrouted_jobs": 18,
+          "ms": 407.5
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 427,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.3994,
+          "perishable_wasted_kg": 382,
+          "priority_weighted_kg": 670.0,
+          "meals_est": 882,
+          "km": 349.8,
+          "kg_per_km": 1.22,
+          "fulfilment_gini": 0.5335,
+          "high_priority_fulfilment": 0.2426,
+          "violations": 0,
+          "unrouted_jobs": 29,
+          "ms": 9.8
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 799,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.7657,
+          "perishable_wasted_kg": 149,
+          "priority_weighted_kg": 1316.5,
+          "meals_est": 1690,
+          "km": 332.1,
+          "kg_per_km": 2.41,
+          "fulfilment_gini": 0.3704,
+          "high_priority_fulfilment": 0.8488,
+          "violations": 0,
+          "unrouted_jobs": 17,
+          "ms": 330.9
+        }
+      }
+    },
+    {
+      "name": "F04",
+      "seed": 303,
+      "supply_ratio": 0.7,
+      "cold_vans": 2,
+      "ambient_vans": 2,
+      "donated_kg": 907,
+      "accepted_kg": 882,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 391,
+          "unsafe_or_late_kg": 488,
+          "perishable_rescue_rate": 0.3578,
+          "perishable_wasted_kg": 350,
+          "priority_weighted_kg": 717.1,
+          "meals_est": 818,
+          "km": 733.0,
+          "kg_per_km": 0.53,
+          "fulfilment_gini": 0.2777,
+          "high_priority_fulfilment": 0.381,
+          "violations": 31,
+          "unrouted_jobs": 0,
+          "ms": 1.4
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 568,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.6679,
+          "perishable_wasted_kg": 181,
+          "priority_weighted_kg": 1181.2,
+          "meals_est": 1196,
+          "km": 326.5,
+          "kg_per_km": 1.74,
+          "fulfilment_gini": 0.3464,
+          "high_priority_fulfilment": 0.6629,
+          "violations": 0,
+          "unrouted_jobs": 25,
+          "ms": 260.8
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 384,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.5119,
+          "perishable_wasted_kg": 266,
+          "priority_weighted_kg": 624.0,
+          "meals_est": 828,
+          "km": 283.6,
+          "kg_per_km": 1.35,
+          "fulfilment_gini": 0.2472,
+          "high_priority_fulfilment": 0.2523,
+          "violations": 0,
+          "unrouted_jobs": 32,
+          "ms": 9.9
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 754,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.822,
+          "perishable_wasted_kg": 97,
+          "priority_weighted_kg": 1413.4,
+          "meals_est": 1580,
+          "km": 321.5,
+          "kg_per_km": 2.34,
+          "fulfilment_gini": 0.2199,
+          "high_priority_fulfilment": 0.6461,
+          "violations": 0,
+          "unrouted_jobs": 18,
+          "ms": 562.6
+        }
+      }
+    },
+    {
+      "name": "F05",
+      "seed": 304,
+      "supply_ratio": 1.0,
+      "cold_vans": 1,
+      "ambient_vans": 1,
+      "donated_kg": 1378,
+      "accepted_kg": 1330,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 149,
+          "unsafe_or_late_kg": 698,
+          "perishable_rescue_rate": 0.1321,
+          "perishable_wasted_kg": 900,
+          "priority_weighted_kg": 278.0,
+          "meals_est": 326,
+          "km": 798.8,
+          "kg_per_km": 0.19,
+          "fulfilment_gini": 0.5068,
+          "high_priority_fulfilment": 0.1024,
+          "violations": 42,
+          "unrouted_jobs": 0,
+          "ms": 2.3
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 432,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2555,
+          "perishable_wasted_kg": 772,
+          "priority_weighted_kg": 1051.2,
+          "meals_est": 896,
+          "km": 173.3,
+          "kg_per_km": 2.49,
+          "fulfilment_gini": 0.6862,
+          "high_priority_fulfilment": 0.7111,
+          "violations": 0,
+          "unrouted_jobs": 34,
+          "ms": 284.1
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 196,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.1514,
+          "perishable_wasted_kg": 880,
+          "priority_weighted_kg": 411.7,
+          "meals_est": 429,
+          "km": 178.7,
+          "kg_per_km": 1.1,
+          "fulfilment_gini": 0.4394,
+          "high_priority_fulfilment": 0.2284,
+          "violations": 0,
+          "unrouted_jobs": 34,
+          "ms": 11.4
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 403,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2613,
+          "perishable_wasted_kg": 766,
+          "priority_weighted_kg": 925.3,
+          "meals_est": 832,
+          "km": 179.3,
+          "kg_per_km": 2.25,
+          "fulfilment_gini": 0.5322,
+          "high_priority_fulfilment": 0.5839,
+          "violations": 0,
+          "unrouted_jobs": 30,
+          "ms": 228.1
+        }
+      }
+    },
+    {
+      "name": "F06",
+      "seed": 305,
+      "supply_ratio": 1.0,
+      "cold_vans": 1,
+      "ambient_vans": 1,
+      "donated_kg": 1070,
+      "accepted_kg": 1013,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 184,
+          "unsafe_or_late_kg": 600,
+          "perishable_rescue_rate": 0.2599,
+          "perishable_wasted_kg": 524,
+          "priority_weighted_kg": 234.7,
+          "meals_est": 418,
+          "km": 1007.1,
+          "kg_per_km": 0.18,
+          "fulfilment_gini": 0.3686,
+          "high_priority_fulfilment": 0.073,
+          "violations": 42,
+          "unrouted_jobs": 0,
+          "ms": 2.7
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 303,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2415,
+          "perishable_wasted_kg": 537,
+          "priority_weighted_kg": 644.1,
+          "meals_est": 621,
+          "km": 160.2,
+          "kg_per_km": 1.89,
+          "fulfilment_gini": 0.637,
+          "high_priority_fulfilment": 0.4572,
+          "violations": 0,
+          "unrouted_jobs": 36,
+          "ms": 130.1
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 204,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2571,
+          "perishable_wasted_kg": 526,
+          "priority_weighted_kg": 281.4,
+          "meals_est": 448,
+          "km": 148.0,
+          "kg_per_km": 1.38,
+          "fulfilment_gini": 0.5156,
+          "high_priority_fulfilment": 0.0,
+          "violations": 0,
+          "unrouted_jobs": 36,
+          "ms": 8.7
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 315,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2316,
+          "perishable_wasted_kg": 544,
+          "priority_weighted_kg": 677.7,
+          "meals_est": 641,
+          "km": 165.5,
+          "kg_per_km": 1.9,
+          "fulfilment_gini": 0.5819,
+          "high_priority_fulfilment": 0.5793,
+          "violations": 0,
+          "unrouted_jobs": 35,
+          "ms": 152.1
+        }
+      }
+    },
+    {
+      "name": "F07",
+      "seed": 306,
+      "supply_ratio": 1.0,
+      "cold_vans": 2,
+      "ambient_vans": 2,
+      "donated_kg": 1629,
+      "accepted_kg": 1525,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 271,
+          "unsafe_or_late_kg": 955,
+          "perishable_rescue_rate": 0.135,
+          "perishable_wasted_kg": 961,
+          "priority_weighted_kg": 395.8,
+          "meals_est": 583,
+          "km": 1115.5,
+          "kg_per_km": 0.24,
+          "fulfilment_gini": 0.5234,
+          "high_priority_fulfilment": 0.2291,
+          "violations": 48,
+          "unrouted_jobs": 0,
+          "ms": 2.3
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 891,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.4959,
+          "perishable_wasted_kg": 560,
+          "priority_weighted_kg": 1562.7,
+          "meals_est": 1944,
+          "km": 307.1,
+          "kg_per_km": 2.9,
+          "fulfilment_gini": 0.2851,
+          "high_priority_fulfilment": 0.7764,
+          "violations": 0,
+          "unrouted_jobs": 27,
+          "ms": 525.6
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 458,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.3015,
+          "perishable_wasted_kg": 776,
+          "priority_weighted_kg": 679.1,
+          "meals_est": 1042,
+          "km": 320.2,
+          "kg_per_km": 1.43,
+          "fulfilment_gini": 0.498,
+          "high_priority_fulfilment": 0.2886,
+          "violations": 0,
+          "unrouted_jobs": 36,
+          "ms": 11.2
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 942,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.541,
+          "perishable_wasted_kg": 510,
+          "priority_weighted_kg": 1644.9,
+          "meals_est": 2058,
+          "km": 308.1,
+          "kg_per_km": 3.06,
+          "fulfilment_gini": 0.2883,
+          "high_priority_fulfilment": 0.7401,
+          "violations": 0,
+          "unrouted_jobs": 23,
+          "ms": 518.3
+        }
+      }
+    },
+    {
+      "name": "F08",
+      "seed": 307,
+      "supply_ratio": 1.0,
+      "cold_vans": 2,
+      "ambient_vans": 2,
+      "donated_kg": 1368,
+      "accepted_kg": 1268,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 334,
+          "unsafe_or_late_kg": 611,
+          "perishable_rescue_rate": 0.2512,
+          "perishable_wasted_kg": 757,
+          "priority_weighted_kg": 451.0,
+          "meals_est": 700,
+          "km": 902.7,
+          "kg_per_km": 0.37,
+          "fulfilment_gini": 0.4843,
+          "high_priority_fulfilment": 0.2868,
+          "violations": 43,
+          "unrouted_jobs": 0,
+          "ms": 1.8
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 767,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.5223,
+          "perishable_wasted_kg": 483,
+          "priority_weighted_kg": 1025.0,
+          "meals_est": 1627,
+          "km": 283.1,
+          "kg_per_km": 2.71,
+          "fulfilment_gini": 0.37,
+          "high_priority_fulfilment": 0.8039,
+          "violations": 0,
+          "unrouted_jobs": 15,
+          "ms": 379.9
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 358,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2908,
+          "perishable_wasted_kg": 717,
+          "priority_weighted_kg": 589.0,
+          "meals_est": 770,
+          "km": 283.6,
+          "kg_per_km": 1.26,
+          "fulfilment_gini": 0.5397,
+          "high_priority_fulfilment": 0.726,
+          "violations": 0,
+          "unrouted_jobs": 27,
+          "ms": 10.0
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 819,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.5826,
+          "perishable_wasted_kg": 422,
+          "priority_weighted_kg": 1102.5,
+          "meals_est": 1727,
+          "km": 291.1,
+          "kg_per_km": 2.81,
+          "fulfilment_gini": 0.1873,
+          "high_priority_fulfilment": 0.9249,
+          "violations": 0,
+          "unrouted_jobs": 12,
+          "ms": 377.7
+        }
+      }
+    },
+    {
+      "name": "F09",
+      "seed": 308,
+      "supply_ratio": 1.4,
+      "cold_vans": 1,
+      "ambient_vans": 1,
+      "donated_kg": 2089,
+      "accepted_kg": 1969,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 145,
+          "unsafe_or_late_kg": 1123,
+          "perishable_rescue_rate": 0.0724,
+          "perishable_wasted_kg": 1447,
+          "priority_weighted_kg": 225.4,
+          "meals_est": 311,
+          "km": 985.1,
+          "kg_per_km": 0.15,
+          "fulfilment_gini": 0.6641,
+          "high_priority_fulfilment": 0.0,
+          "violations": 63,
+          "unrouted_jobs": 0,
+          "ms": 5.6
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 542,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2596,
+          "perishable_wasted_kg": 1155,
+          "priority_weighted_kg": 867.2,
+          "meals_est": 1107,
+          "km": 156.6,
+          "kg_per_km": 3.46,
+          "fulfilment_gini": 0.5986,
+          "high_priority_fulfilment": 0.0,
+          "violations": 0,
+          "unrouted_jobs": 45,
+          "ms": 545.3
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 299,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.1321,
+          "perishable_wasted_kg": 1354,
+          "priority_weighted_kg": 437.0,
+          "meals_est": 620,
+          "km": 141.3,
+          "kg_per_km": 2.12,
+          "fulfilment_gini": 0.6274,
+          "high_priority_fulfilment": 0.0,
+          "violations": 0,
+          "unrouted_jobs": 48,
+          "ms": 19.4
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 472,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.1955,
+          "perishable_wasted_kg": 1255,
+          "priority_weighted_kg": 801.4,
+          "meals_est": 966,
+          "km": 161.8,
+          "kg_per_km": 2.92,
+          "fulfilment_gini": 0.4906,
+          "high_priority_fulfilment": 0.6667,
+          "violations": 0,
+          "unrouted_jobs": 47,
+          "ms": 424.0
+        }
+      }
+    },
+    {
+      "name": "F10",
+      "seed": 309,
+      "supply_ratio": 1.4,
+      "cold_vans": 1,
+      "ambient_vans": 1,
+      "donated_kg": 2610,
+      "accepted_kg": 2453,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 108,
+          "unsafe_or_late_kg": 1360,
+          "perishable_rescue_rate": 0.0688,
+          "perishable_wasted_kg": 1461,
+          "priority_weighted_kg": 183.6,
+          "meals_est": 217,
+          "km": 1383.6,
+          "kg_per_km": 0.08,
+          "fulfilment_gini": 0.6618,
+          "high_priority_fulfilment": 0.0469,
+          "violations": 75,
+          "unrouted_jobs": 0,
+          "ms": 5.9
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 437,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.144,
+          "perishable_wasted_kg": 1343,
+          "priority_weighted_kg": 1015.1,
+          "meals_est": 901,
+          "km": 160.3,
+          "kg_per_km": 2.73,
+          "fulfilment_gini": 0.5562,
+          "high_priority_fulfilment": 0.2752,
+          "violations": 0,
+          "unrouted_jobs": 58,
+          "ms": 232.3
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 371,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.202,
+          "perishable_wasted_kg": 1252,
+          "priority_weighted_kg": 834.8,
+          "meals_est": 816,
+          "km": 102.7,
+          "kg_per_km": 3.61,
+          "fulfilment_gini": 0.544,
+          "high_priority_fulfilment": 0.2376,
+          "violations": 0,
+          "unrouted_jobs": 57,
+          "ms": 17.3
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 592,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2071,
+          "perishable_wasted_kg": 1244,
+          "priority_weighted_kg": 1418.8,
+          "meals_est": 1221,
+          "km": 141.7,
+          "kg_per_km": 4.18,
+          "fulfilment_gini": 0.495,
+          "high_priority_fulfilment": 0.4953,
+          "violations": 0,
+          "unrouted_jobs": 52,
+          "ms": 491.9
+        }
+      }
+    },
+    {
+      "name": "F11",
+      "seed": 310,
+      "supply_ratio": 1.4,
+      "cold_vans": 2,
+      "ambient_vans": 2,
+      "donated_kg": 2374,
+      "accepted_kg": 2157,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 410,
+          "unsafe_or_late_kg": 778,
+          "perishable_rescue_rate": 0.1231,
+          "perishable_wasted_kg": 1382,
+          "priority_weighted_kg": 547.1,
+          "meals_est": 849,
+          "km": 1141.4,
+          "kg_per_km": 0.36,
+          "fulfilment_gini": 0.4799,
+          "high_priority_fulfilment": 0.0265,
+          "violations": 58,
+          "unrouted_jobs": 0,
+          "ms": 4.6
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 843,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2633,
+          "perishable_wasted_kg": 1161,
+          "priority_weighted_kg": 1507.2,
+          "meals_est": 1732,
+          "km": 323.0,
+          "kg_per_km": 2.61,
+          "fulfilment_gini": 0.3723,
+          "high_priority_fulfilment": 0.7507,
+          "violations": 0,
+          "unrouted_jobs": 28,
+          "ms": 1012.3
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 495,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.1846,
+          "perishable_wasted_kg": 1285,
+          "priority_weighted_kg": 773.7,
+          "meals_est": 1019,
+          "km": 317.7,
+          "kg_per_km": 1.56,
+          "fulfilment_gini": 0.341,
+          "high_priority_fulfilment": 0.2823,
+          "violations": 0,
+          "unrouted_jobs": 43,
+          "ms": 17.8
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 875,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.2836,
+          "perishable_wasted_kg": 1129,
+          "priority_weighted_kg": 1505.9,
+          "meals_est": 1809,
+          "km": 335.8,
+          "kg_per_km": 2.61,
+          "fulfilment_gini": 0.3082,
+          "high_priority_fulfilment": 0.6893,
+          "violations": 0,
+          "unrouted_jobs": 31,
+          "ms": 1065.4
+        }
+      }
+    },
+    {
+      "name": "F12",
+      "seed": 311,
+      "supply_ratio": 1.4,
+      "cold_vans": 2,
+      "ambient_vans": 2,
+      "donated_kg": 1841,
+      "accepted_kg": 1636,
+      "policies": {
+        "baseline": {
+          "delivered_safe_kg": 318,
+          "unsafe_or_late_kg": 891,
+          "perishable_rescue_rate": 0.2463,
+          "perishable_wasted_kg": 756,
+          "priority_weighted_kg": 517.5,
+          "meals_est": 722,
+          "km": 1276.5,
+          "kg_per_km": 0.25,
+          "fulfilment_gini": 0.4908,
+          "high_priority_fulfilment": 0.388,
+          "violations": 53,
+          "unrouted_jobs": 0,
+          "ms": 3.5
+        },
+        "greedy+ins": {
+          "delivered_safe_kg": 726,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.3799,
+          "perishable_wasted_kg": 622,
+          "priority_weighted_kg": 1309.5,
+          "meals_est": 1569,
+          "km": 342.2,
+          "kg_per_km": 2.12,
+          "fulfilment_gini": 0.3516,
+          "high_priority_fulfilment": 0.5948,
+          "violations": 0,
+          "unrouted_jobs": 35,
+          "ms": 496.2
+        },
+        "lp+direct": {
+          "delivered_safe_kg": 453,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.347,
+          "perishable_wasted_kg": 655,
+          "priority_weighted_kg": 634.8,
+          "meals_est": 992,
+          "km": 365.8,
+          "kg_per_km": 1.24,
+          "fulfilment_gini": 0.3836,
+          "high_priority_fulfilment": 0.3414,
+          "violations": 0,
+          "unrouted_jobs": 37,
+          "ms": 12.7
+        },
+        "lp+ins": {
+          "delivered_safe_kg": 802,
+          "unsafe_or_late_kg": 0,
+          "perishable_rescue_rate": 0.4756,
+          "perishable_wasted_kg": 526,
+          "priority_weighted_kg": 1411.3,
+          "meals_est": 1751,
+          "km": 327.7,
+          "kg_per_km": 2.45,
+          "fulfilment_gini": 0.3246,
+          "high_priority_fulfilment": 0.6815,
+          "violations": 0,
+          "unrouted_jobs": 28,
+          "ms": 605.4
+        }
+      }
+    }
+  ],
+  "summary": {
+    "policies": {
+      "baseline": {
+        "delivered_safe_kg": {
+          "mean": 252.1667,
+          "std": 115.4006
+        },
+        "priority_weighted_kg": {
+          "mean": 370.5417,
+          "std": 173.6348
+        },
+        "perishable_rescue_rate": {
+          "mean": 0.1935,
+          "std": 0.0872
+        },
+        "high_priority_fulfilment": {
+          "mean": 0.145,
+          "std": 0.1329
+        },
+        "km": {
+          "mean": 936.0583,
+          "std": 255.5477
+        },
+        "kg_per_km": {
+          "mean": 0.2842,
+          "std": 0.139
+        },
+        "fulfilment_gini": {
+          "mean": 0.4877,
+          "std": 0.1057
+        },
+        "violations": {
+          "mean": 45.25,
+          "std": 14.231
+        },
+        "unsafe_or_late_kg": {
+          "mean": 750,
+          "std": 271.6057
+        },
+        "ms": {
+          "mean": 2.85,
+          "std": 1.6018
+        }
+      },
+      "greedy+ins": {
+        "delivered_safe_kg": {
+          "mean": 572.4167,
+          "std": 208.5863
+        },
+        "priority_weighted_kg": {
+          "mean": 1039.7667,
+          "std": 328.9258
+        },
+        "perishable_rescue_rate": {
+          "mean": 0.4056,
+          "std": 0.1844
+        },
+        "high_priority_fulfilment": {
+          "mean": 0.5636,
+          "std": 0.2421
+        },
+        "km": {
+          "mean": 240.8917,
+          "std": 76.8926
+        },
+        "kg_per_km": {
+          "mean": 2.3833,
+          "std": 0.5167
+        },
+        "fulfilment_gini": {
+          "mean": 0.4703,
+          "std": 0.1318
+        },
+        "violations": {
+          "mean": 0,
+          "std": 0.0
+        },
+        "unsafe_or_late_kg": {
+          "mean": 0,
+          "std": 0.0
+        },
+        "ms": {
+          "mean": 373.0,
+          "std": 245.8727
+        }
+      },
+      "lp+direct": {
+        "delivered_safe_kg": {
+          "mean": 327.6667,
+          "std": 121.8061
+        },
+        "priority_weighted_kg": {
+          "mean": 535.0667,
+          "std": 198.4046
+        },
+        "perishable_rescue_rate": {
+          "mean": 0.2648,
+          "std": 0.1077
+        },
+        "high_priority_fulfilment": {
+          "mean": 0.2822,
+          "std": 0.1884
+        },
+        "km": {
+          "mean": 233.3,
+          "std": 91.0869
+        },
+        "kg_per_km": {
+          "mean": 1.5133,
+          "std": 0.7016
+        },
+        "fulfilment_gini": {
+          "mean": 0.4891,
+          "std": 0.1111
+        },
+        "violations": {
+          "mean": 0,
+          "std": 0.0
+        },
+        "unsafe_or_late_kg": {
+          "mean": 0,
+          "std": 0.0
+        },
+        "ms": {
+          "mean": 11.9333,
+          "std": 3.9007
+        }
+      },
+      "lp+ins": {
+        "delivered_safe_kg": {
+          "mean": 619.6667,
+          "std": 227.8414
+        },
+        "priority_weighted_kg": {
+          "mean": 1113.6917,
+          "std": 372.02
+        },
+        "perishable_rescue_rate": {
+          "mean": 0.4335,
+          "std": 0.2038
+        },
+        "high_priority_fulfilment": {
+          "mean": 0.6517,
+          "std": 0.1366
+        },
+        "km": {
+          "mean": 241.0917,
+          "std": 79.4618
+        },
+        "kg_per_km": {
+          "mean": 2.5792,
+          "std": 0.6002
+        },
+        "fulfilment_gini": {
+          "mean": 0.4031,
+          "std": 0.1297
+        },
+        "violations": {
+          "mean": 0,
+          "std": 0.0
+        },
+        "unsafe_or_late_kg": {
+          "mean": 0,
+          "std": 0.0
+        },
+        "ms": {
+          "mean": 421.8417,
+          "std": 249.5728
+        }
+      }
+    },
+    "tests": {
+      "lp+ins_vs_baseline:delivered_safe_kg": {
+        "mean_diff": 367.5,
+        "wins": 12,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p": 0.00049
+      },
+      "lp+ins_vs_baseline:priority_weighted_kg": {
+        "mean_diff": 743.15,
+        "wins": 12,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p": 0.00049
+      },
+      "lp+ins_vs_baseline:perishable_rescue_rate": {
+        "mean_diff": 0.24,
+        "wins": 11,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p": 0.00098
+      },
+      "lp+ins_vs_baseline:km": {
+        "mean_diff": -694.967,
+        "wins": 0,
+        "ties": 0,
+        "losses": 12,
+        "wilcoxon_p": 0.00049
+      },
+      "lp+ins_vs_greedy+ins:delivered_safe_kg": {
+        "mean_diff": 47.25,
+        "wins": 10,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p": 0.03271
+      },
+      "lp+ins_vs_greedy+ins:priority_weighted_kg": {
+        "mean_diff": 73.925,
+        "wins": 9,
+        "ties": 0,
+        "losses": 3,
+        "wilcoxon_p": 0.07715
+      },
+      "lp+ins_vs_greedy+ins:perishable_rescue_rate": {
+        "mean_diff": 0.028,
+        "wins": 8,
+        "ties": 0,
+        "losses": 4,
+        "wilcoxon_p": 0.2334
+      },
+      "lp+ins_vs_greedy+ins:km": {
+        "mean_diff": 0.2,
+        "wins": 8,
+        "ties": 0,
+        "losses": 4,
+        "wilcoxon_p": 0.7334
+      },
+      "lp+ins_vs_lp+direct:delivered_safe_kg": {
+        "mean_diff": 292,
+        "wins": 12,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p": 0.00049
+      },
+      "lp+ins_vs_lp+direct:priority_weighted_kg": {
+        "mean_diff": 578.625,
+        "wins": 12,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p": 0.00049
+      },
+      "lp+ins_vs_lp+direct:perishable_rescue_rate": {
+        "mean_diff": 0.169,
+        "wins": 11,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p": 0.00146
+      },
+      "lp+ins_vs_lp+direct:km": {
+        "mean_diff": 7.792,
+        "wins": 8,
+        "ties": 0,
+        "losses": 4,
+        "wilcoxon_p": 0.26611
+      }
+    },
+    "by_supply": {
+      "0.7": {
+        "baseline": 276.8,
+        "greedy+ins": 482,
+        "lp+direct": 274.5,
+        "lp+ins": 554
+      },
+      "1.0": {
+        "baseline": 234.5,
+        "greedy+ins": 598.2,
+        "lp+direct": 304,
+        "lp+ins": 619.8
+      },
+      "1.4": {
+        "baseline": 245.2,
+        "greedy+ins": 637,
+        "lp+direct": 404.5,
+        "lp+ins": 685.2
+      }
+    },
+    "by_fleet": {
+      "2": {
+        "baseline": 146.3,
+        "greedy+ins": 387.7,
+        "lp+direct": 226.2,
+        "lp+ins": 407.5
+      },
+      "4": {
+        "baseline": 358,
+        "greedy+ins": 757.2,
+        "lp+direct": 429.2,
+        "lp+ins": 831.8
+      }
+    }
+  },
+  "faults": [
+    {
+      "case": "solver_failure",
+      "seed": 401,
+      "status": "completed",
+      "recoveries": 1,
+      "failed_steps": [
+        "match_lp:error"
+      ],
+      "delivered_safe_kg": 797,
+      "final_violations": 0,
+      "rejected_lots": 3
+    },
+    {
+      "case": "solver_failure",
+      "seed": 402,
+      "status": "completed",
+      "recoveries": 1,
+      "failed_steps": [
+        "match_lp:error"
+      ],
+      "delivered_safe_kg": 752,
+      "final_violations": 0,
+      "rejected_lots": 4
+    },
+    {
+      "case": "routing_failure",
+      "seed": 401,
+      "status": "completed",
+      "recoveries": 1,
+      "failed_steps": [
+        "route_insertion:error"
+      ],
+      "delivered_safe_kg": 534,
+      "final_violations": 0,
+      "rejected_lots": 3
+    },
+    {
+      "case": "routing_failure",
+      "seed": 402,
+      "status": "completed",
+      "recoveries": 1,
+      "failed_steps": [
+        "route_insertion:error"
+      ],
+      "delivered_safe_kg": 435,
+      "final_violations": 0,
+      "rejected_lots": 4
+    },
+    {
+      "case": "solver+routing_failure",
+      "seed": 401,
+      "status": "completed",
+      "recoveries": 2,
+      "failed_steps": [
+        "match_lp:error",
+        "route_insertion:error"
+      ],
+      "delivered_safe_kg": 632,
+      "final_violations": 0,
+      "rejected_lots": 3
+    },
+    {
+      "case": "solver+routing_failure",
+      "seed": 402,
+      "status": "completed",
+      "recoveries": 2,
+      "failed_steps": [
+        "match_lp:error",
+        "route_insertion:error"
+      ],
+      "delivered_safe_kg": 369,
+      "final_violations": 0,
+      "rejected_lots": 4
+    },
+    {
+      "case": "cold_van_breakdown",
+      "seed": 401,
+      "status": "completed",
+      "recoveries": 0,
+      "failed_steps": [],
+      "delivered_safe_kg": 801,
+      "final_violations": 0,
+      "rejected_lots": 3
+    },
+    {
+      "case": "cold_van_breakdown",
+      "seed": 402,
+      "status": "completed",
+      "recoveries": 0,
+      "failed_steps": [],
+      "delivered_safe_kg": 655,
+      "final_violations": 0,
+      "rejected_lots": 4
+    },
+    {
+      "case": "corrupt_donation_records",
+      "seed": 401,
+      "status": "completed",
+      "recoveries": 0,
+      "failed_steps": [],
+      "delivered_safe_kg": 865,
+      "final_violations": 0,
+      "rejected_lots": 5
+    },
+    {
+      "case": "corrupt_donation_records",
+      "seed": 402,
+      "status": "completed",
+      "recoveries": 0,
+      "failed_steps": [],
+      "delivered_safe_kg": 743,
+      "final_violations": 0,
+      "rejected_lots": 6
+    },
+    {
+      "case": "forced_nearest_matcher",
+      "seed": 401,
+      "status": "completed",
+      "recoveries": 0,
+      "failed_steps": [],
+      "delivered_safe_kg": 815,
+      "final_violations": 0,
+      "rejected_lots": 3
+    },
+    {
+      "case": "forced_nearest_matcher",
+      "seed": 402,
+      "status": "completed",
+      "recoveries": 0,
+      "failed_steps": [],
+      "delivered_safe_kg": 759,
+      "final_violations": 0,
+      "rejected_lots": 4
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FoodChain AI — Safety-verified surplus food redistribution</title>
+<link rel="stylesheet" href="/static/ui.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="mark">FC</div><div>FoodChain AI<small>Surplus food rescue</small></div></div>
+    <nav class="nav">
+      <a href="#overview" data-p="overview">Overview</a>
+      <a href="#console" data-p="console">Dispatch console</a>
+      <a href="#eval" data-p="eval">Evaluation</a>
+      <a href="#runs" data-p="runs">Run history</a>
+    </nav>
+    <div class="foot">Synthetic city, donors, NGOs and fleet. Not for operational use.</div>
+  </aside>
+  <main>
+    <section class="page" id="p-overview">
+      <div class="hero">
+        <div class="tag">Food distribution · NGO resource optimisation</div>
+        <h1>Get tonight's surplus food to the people who need it most, before it stops being safe to eat.</h1>
+        <p>FoodChain AI screens donated lots for food safety, matches them to NGOs with a priority-weighted linear program that only allows
+          pairs that can arrive before the food's safe-until time, then builds van routes with a pickup-and-delivery heuristic that respects
+          time windows, capacity and the cold chain. Every route is re-simulated by a verifier, and a coordinator approves before drivers are dispatched.</p>
+        <a class="btn primary" href="#console">Open dispatch console</a>
+        <a class="btn" style="background:transparent;color:#e2e8f0" href="#eval">See evaluation</a>
+      </div>
+      <div class="grid g4" style="margin-top:16px" id="ovKpis"></div>
+      <div class="grid g2" style="margin-top:16px">
+        <div class="card"><div class="h"><h3>Research question</h3></div><div class="b">
+          <p style="margin-top:0"><b>RQ.</b> How much more food reaches high-priority NGOs safely when matching is safety-aware and priority-weighted
+            and routing consolidates pickups, compared with nearest-NGO coordination, and which of the two components contributes the gain?</p>
+          <p><b>H1.</b> LP matching + insertion routing delivers more safe kilograms than nearest-NGO + direct dispatch.<br>
+             <b>H2.</b> Routing (consolidation) contributes more than matching; tested with a greedy-matching and a direct-dispatch ablation.</p>
+          <p class="muted small" style="margin-bottom:0">Plans are scored by simulation: food arriving after safe-until, after closing, or without the cold chain counts as not delivered.</p></div></div>
+        <div class="card"><div class="h"><h3>Agents</h3></div><div class="b"><div class="flow" id="ovFlow"></div></div></div>
+      </div>
+    </section>
+
+    <section class="page" id="p-console">
+      <div class="hdr"><div><h1>Dispatch console</h1><p>Tonight 18:00–24:00 · generate a scenario, run the agents, approve route sheets.</p></div><div id="runBadge"></div></div>
+      <div class="grid" style="grid-template-columns:290px 1fr;align-items:start">
+        <div class="card"><div class="h"><h3>Scenario</h3></div><div class="b">
+          <label class="f">Seed</label><input id="seed" type="number" value="4">
+          <label class="f">Supply / NGO demand <span class="muted" id="sv">100%</span></label><input id="sup" type="range" min="40" max="160" value="100">
+          <label class="f">Refrigerated vans</label><input id="cv" type="number" min="0" max="6" value="2">
+          <label class="f">Ambient vans</label><input id="av" type="number" min="0" max="6" value="2">
+          <label class="f">Matching</label><select id="matcher"><option value="auto">Auto (LP → greedy)</option><option value="greedy">Greedy only</option><option value="nearest">Force nearest-NGO baseline</option></select>
+          <label class="f">Fault injection</label>
+          <div class="chk"><input type="checkbox" id="f_lp">LP solver fails</div>
+          <div class="chk"><input type="checkbox" id="f_rt">Route optimiser crashes</div>
+          <div class="chk"><input type="checkbox" id="f_cold">A refrigerated van breaks down</div>
+          <div class="chk"><input type="checkbox" id="f_bad">Corrupted donation records</div>
+          <button class="btn primary" style="width:100%;margin-top:14px" id="runBtn">Run agents</button>
+        </div></div>
+        <div class="grid">
+          <div class="grid g4" id="kpis"></div>
+          <div class="card"><div class="h"><h3>Plan &amp; execution</h3></div><div class="b"><div class="steps" id="steps"><div class="muted">Run the agents to see the plan.</div></div></div></div>
+          <div id="approvalBox"></div>
+          <div class="grid" style="grid-template-columns:1.4fr 1fr">
+            <div class="card"><div class="h"><h3>City map &amp; routes</h3><div class="legend"><span><i style="background:#ea580c"></i>donor</span><span><i style="background:#15803d"></i>NGO</span><span><i style="background:#0f172a"></i>hub</span><span><i style="background:#94a3b8"></i>rejected lot</span></div></div>
+              <div class="b" style="padding:6px"><svg id="map" viewBox="0 0 760 560" style="width:100%;display:block"></svg></div></div>
+            <div class="card"><div class="h"><h3>Verification</h3></div><div class="b" id="checks"><div class="muted">—</div></div></div>
+          </div>
+          <div class="card"><div class="tabs" id="tabs"><button data-t="lots" class="on">Donated lots</button><button data-t="match">Matches</button><button data-t="rt">Van schedules</button>
+            <button data-t="ngo">NGO fulfilment</button><button data-t="tl">Agent timeline</button><button data-t="out">Outbox</button></div>
+            <div class="tabp on" id="t-lots"><div class="scroll" id="lots"></div></div>
+            <div class="tabp" id="t-match"><div class="scroll" id="match"></div></div>
+            <div class="tabp" id="t-rt"><div class="b" id="rt"></div></div>
+            <div class="tabp" id="t-ngo"><div class="scroll" id="ngo"></div></div>
+            <div class="tabp" id="t-tl"><div class="scroll" style="max-height:520px"><ul class="tl" id="timeline"></ul></div></div>
+            <div class="tabp" id="t-out"><div class="b" id="out"><div class="empty">Messages are queued after approval.</div></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="p-eval">
+      <div class="hdr"><div><h1>Evaluation</h1><p>Measured by the reproducible harness on 12 synthetic evenings.</p></div><div><span class="muted small" id="evalAt"></span> <button class="btn" id="evalBtn">Re-run evaluation</button></div></div>
+      <div id="evalBody"><div class="empty"><span class="spin"></span></div></div>
+    </section>
+    <section class="page" id="p-runs"><div class="hdr"><div><h1>Run history</h1><p>Persisted in SQLite with full audit trail.</p></div></div><div class="card" id="runsTable"></div></section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
